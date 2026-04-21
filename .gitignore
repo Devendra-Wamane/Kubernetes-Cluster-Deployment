@@ -1,0 +1,33 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+tmp/
+.cache/
+
+# Docker/Kubernetes local artifacts
+*.pid
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/

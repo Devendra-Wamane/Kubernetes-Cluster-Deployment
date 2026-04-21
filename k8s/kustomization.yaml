@@ -1,0 +1,20 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: microservices
+
+resources:
+  - namespace.yaml
+  - secrets.yaml
+  - configmap.yaml
+  - postgres-init-configmap.yaml
+  - postgres-pvc.yaml
+  - postgres-deployment.yaml
+  - postgres-service.yaml
+  - user-service-deployment.yaml
+  - user-service-service.yaml
+  - product-service-deployment.yaml
+  - product-service-service.yaml
+  - api-gateway-deployment.yaml
+  - api-gateway-service.yaml
+  - observability
